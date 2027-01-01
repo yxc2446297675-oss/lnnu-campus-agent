@@ -1,0 +1,4 @@
+# Additional local/Docker dependencies (local ASGI server & persistent ChromaDB)
+-r requirements.txt
+uvicorn[standard]>=0.30.0
+chromadb>=0.5.15
