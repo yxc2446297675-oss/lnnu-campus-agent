@@ -1,0 +1,20 @@
+services:
+  campus-agent:
+    build: .
+    container_name: lnnu-campus-agent
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - LLM_PROVIDER=${LLM_PROVIDER:-openai_compatible}
+      - EMBED_PROVIDER=${EMBED_PROVIDER:-openai_compatible}
+      - AUTO_BUILD_INDEX=true
+    volumes:
+      - ./data/docs:/app/data/docs:ro
+      - ./data/urls.json:/app/data/urls.json:ro
+      - chroma_data:/app/data/chroma_db
+
+volumes:
+  chroma_data:

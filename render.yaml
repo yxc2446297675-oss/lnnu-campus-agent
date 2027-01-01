@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: lnnu-campus-agent
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: LLM_PROVIDER
+        value: openai_compatible
+      - key: EMBED_PROVIDER
+        value: openai_compatible
+      - key: OPENAI_BASE_URL
+        value: https://api.siliconflow.cn/v1
+      - key: OPENAI_LLM_MODEL
+        value: Qwen/Qwen2.5-7B-Instruct
+      - key: OPENAI_EMBED_MODEL
+        value: BAAI/bge-m3
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: WECHAT_TOKEN
+        value: lnnu_campus_agent_token
+      - key: AUTO_BUILD_INDEX
+        value: "true"

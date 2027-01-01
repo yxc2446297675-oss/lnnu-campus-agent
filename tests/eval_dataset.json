@@ -1,0 +1,50 @@
+[
+  {
+    "id": "q01",
+    "query": "我想查期末成绩和课表，教务系统入口在哪？",
+    "expected_intent": "NAVIGATE",
+    "expected_url": "https://jwc.lnnu.edu.cn/"
+  },
+  {
+    "id": "q02",
+    "query": "学校学费在哪交？",
+    "expected_intent": "NAVIGATE",
+    "expected_url": "https://jcc.lnnu.edu.cn/"
+  },
+  {
+    "id": "q03",
+    "query": "计算机与人工智能学院官网链接给我",
+    "expected_intent": "NAVIGATE",
+    "expected_url": "https://jsj.lnnu.edu.cn/"
+  },
+  {
+    "id": "q04",
+    "query": "生病考不了期末怎么申请缓考？给我教务处网址",
+    "expected_intent": "COMPOUND",
+    "expected_url": "https://jwc.lnnu.edu.cn/"
+  },
+  {
+    "id": "q05",
+    "query": "国家奖学金和助学金在哪看评定通知，流程是什么？",
+    "expected_intent": "COMPOUND",
+    "expected_url": "https://xgb.lnnu.edu.cn/"
+  },
+  {
+    "id": "q06",
+    "query": "辽师保研推免政策去哪个网站查？",
+    "expected_intent": "NAVIGATE",
+    "expected_url": "https://master.lnnu.edu.cn/"
+  },
+  {
+    "id": "q07",
+    "query": "图书馆借书和查知网数据库从哪进？",
+    "expected_intent": "NAVIGATE",
+    "expected_url": "https://lib.lnnu.edu.cn/"
+  },
+  {
+    "id": "q08",
+    "query": "你好，你是谁？",
+    "expected_intent": "GENERAL",
+    "expected_url": ""
+  }
+]
