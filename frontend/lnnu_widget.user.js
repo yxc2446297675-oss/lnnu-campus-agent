@@ -11,9 +11,8 @@
 
 (function () {
   "use strict";
-  // 部署到云端后，将下方地址改为你的公网 HTTPS 域名（不要带末尾斜杠），例如：
-  // const SERVER_ORIGIN = "https://lnnu-campus-agent.onrender.com";
-  const SERVER_ORIGIN = "http://127.0.0.1:8000";
+  // 已配置为魔搭云端免费公网 HTTPS 地址（关掉自己电脑也能在辽师官网直接使用）
+  const SERVER_ORIGIN = "https://yxczs18-lnnu-campus-agent.ms.show";
 
   window.CAMPUS_AGENT_API = SERVER_ORIGIN;
   const script = document.createElement("script");
