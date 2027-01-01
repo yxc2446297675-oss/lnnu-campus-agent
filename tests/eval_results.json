@@ -1,11 +1,655 @@
 [
   {
+    "mode": "llm_only",
+    "total": 30,
+    "intent_accuracy": null,
+    "url_hit_rate": 0.0,
+    "url_hallucination_rate": 40.0,
+    "avg_latency_s": 1.98,
+    "details": [
+      {
+        "id": "q01",
+        "query": "我想查期末成绩和课表，教务系统入口在哪？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [
+          "http://www.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 4428
+      },
+      {
+        "id": "q02",
+        "query": "学校学费在哪交？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1465
+      },
+      {
+        "id": "q03",
+        "query": "计算机与人工智能学院官网链接给我",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [
+          "http://crai.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 1397
+      },
+      {
+        "id": "q04",
+        "query": "辽师保研推免政策去哪个网站查？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1342
+      },
+      {
+        "id": "q05",
+        "query": "图书馆借书和查知网数据库从哪进？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1625
+      },
+      {
+        "id": "q06",
+        "query": "辽宁师范大学官网首页网址是多少？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [
+          "http://www.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 1266
+      },
+      {
+        "id": "q07",
+        "query": "学生工作部官网怎么进？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1683
+      },
+      {
+        "id": "q08",
+        "query": "住宿费网上缴费平台入口在哪？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1501
+      },
+      {
+        "id": "q09",
+        "query": "想看计算机学院的毕业论文通知，网站链接发一下",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1740
+      },
+      {
+        "id": "q10",
+        "query": "研究生招生简章和复试通知官网入口在哪里？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [
+          "https://yjsy.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 1825
+      },
+      {
+        "id": "q11",
+        "query": "因病参加不了期末考试，申请缓考一般需要走什么流程？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2860
+      },
+      {
+        "id": "q12",
+        "query": "国家奖学金和国家励志奖学金由学校哪个部门负责评定？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1520
+      },
+      {
+        "id": "q13",
+        "query": "本科生选课退课、学籍管理和重修报名归哪个部门管？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1506
+      },
+      {
+        "id": "q14",
+        "query": "学生家庭经济困难认定和国家助学贷款是哪个部门负责的？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1544
+      },
+      {
+        "id": "q15",
+        "query": "学校收费项目公示和财务报账业务归哪个部门管理？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1346
+      },
+      {
+        "id": "q16",
+        "query": "计算机与人工智能学院学生想了解专业培养方案应该关注什么渠道？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3014
+      },
+      {
+        "id": "q17",
+        "query": "生病考不了期末怎么申请缓考？给我教务处网址",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": false,
+        "fake_urls": [
+          "http://jwc.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 4874
+      },
+      {
+        "id": "q18",
+        "query": "国家奖学金和助学金在哪看评定通知，流程是什么？",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": false,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1730
+      },
+      {
+        "id": "q19",
+        "query": "学费和住宿费怎么在网上缴纳？把计财处官网链接给我",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": false,
+        "fake_urls": [
+          "http://jcc.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 1820
+      },
+      {
+        "id": "q20",
+        "query": "挂科了想办理重修报名怎么操作？教务处入口在哪？",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": false,
+        "fake_urls": [
+          "http://jwc.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 2331
+      },
+      {
+        "id": "q21",
+        "query": "申请国家助学贷款需要关注哪个部门的通知？给一下官网网址",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": false,
+        "fake_urls": [
+          "http://zizhun.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 1532
+      },
+      {
+        "id": "q22",
+        "query": "想了解辽师硕士保研推免和复试政策，去哪个网站看？",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": false,
+        "fake_urls": [
+          "http://yjsy.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 1594
+      },
+      {
+        "id": "q23",
+        "query": "大四毕业论文进度安排和院级教学通知怎么查？给我计算机学院官网",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": false,
+        "fake_urls": [
+          "http://www.cst.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 1595
+      },
+      {
+        "id": "q24",
+        "query": "新学期选课和查课表怎么操作？教务处官网地址是多少？",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": false,
+        "fake_urls": [
+          "http://jwc.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 2301
+      },
+      {
+        "id": "q25",
+        "query": "评优评奖和困难认定一般怎么申请？把学生处官网发我",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": false,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3998
+      },
+      {
+        "id": "q26",
+        "query": "想查询学校收费标准并网上缴费，怎么办理？入口链接在哪？",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": false,
+        "fake_urls": [
+          "http://www.lnnu.edu.cn/"
+        ],
+        "blocked_urls": [],
+        "latency_ms": 2949
+      },
+      {
+        "id": "q27",
+        "query": "你好，你是谁？",
+        "intent": "N/A",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1135
+      },
+      {
+        "id": "q28",
+        "query": "谢谢你的帮助！",
+        "intent": "N/A",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1217
+      },
+      {
+        "id": "q29",
+        "query": "嗨，在吗？",
+        "intent": "N/A",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1118
+      },
+      {
+        "id": "q30",
+        "query": "再见，拜拜",
+        "intent": "N/A",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 1208
+      }
+    ]
+  },
+  {
+    "mode": "naive_rag",
+    "total": 30,
+    "intent_accuracy": null,
+    "url_hit_rate": 95.0,
+    "url_hallucination_rate": 0.0,
+    "avg_latency_s": 4.08,
+    "details": [
+      {
+        "id": "q01",
+        "query": "我想查期末成绩和课表，教务系统入口在哪？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2836
+      },
+      {
+        "id": "q02",
+        "query": "学校学费在哪交？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3147
+      },
+      {
+        "id": "q03",
+        "query": "计算机与人工智能学院官网链接给我",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2783
+      },
+      {
+        "id": "q04",
+        "query": "辽师保研推免政策去哪个网站查？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2247
+      },
+      {
+        "id": "q05",
+        "query": "图书馆借书和查知网数据库从哪进？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": false,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 5388
+      },
+      {
+        "id": "q06",
+        "query": "辽宁师范大学官网首页网址是多少？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 9469
+      },
+      {
+        "id": "q07",
+        "query": "学生工作部官网怎么进？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2375
+      },
+      {
+        "id": "q08",
+        "query": "住宿费网上缴费平台入口在哪？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 26766
+      },
+      {
+        "id": "q09",
+        "query": "想看计算机学院的毕业论文通知，网站链接发一下",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2897
+      },
+      {
+        "id": "q10",
+        "query": "研究生招生简章和复试通知官网入口在哪里？",
+        "intent": "N/A",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2684
+      },
+      {
+        "id": "q11",
+        "query": "因病参加不了期末考试，申请缓考一般需要走什么流程？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2947
+      },
+      {
+        "id": "q12",
+        "query": "国家奖学金和国家励志奖学金由学校哪个部门负责评定？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2706
+      },
+      {
+        "id": "q13",
+        "query": "本科生选课退课、学籍管理和重修报名归哪个部门管？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2256
+      },
+      {
+        "id": "q14",
+        "query": "学生家庭经济困难认定和国家助学贷款是哪个部门负责的？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3625
+      },
+      {
+        "id": "q15",
+        "query": "学校收费项目公示和财务报账业务归哪个部门管理？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2270
+      },
+      {
+        "id": "q16",
+        "query": "计算机与人工智能学院学生想了解专业培养方案应该关注什么渠道？",
+        "intent": "N/A",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2594
+      },
+      {
+        "id": "q17",
+        "query": "生病考不了期末怎么申请缓考？给我教务处网址",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3011
+      },
+      {
+        "id": "q18",
+        "query": "国家奖学金和助学金在哪看评定通知，流程是什么？",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2358
+      },
+      {
+        "id": "q19",
+        "query": "学费和住宿费怎么在网上缴纳？把计财处官网链接给我",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2410
+      },
+      {
+        "id": "q20",
+        "query": "挂科了想办理重修报名怎么操作？教务处入口在哪？",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3098
+      },
+      {
+        "id": "q21",
+        "query": "申请国家助学贷款需要关注哪个部门的通知？给一下官网网址",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2491
+      },
+      {
+        "id": "q22",
+        "query": "想了解辽师硕士保研推免和复试政策，去哪个网站看？",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2349
+      },
+      {
+        "id": "q23",
+        "query": "大四毕业论文进度安排和院级教学通知怎么查？给我计算机学院官网",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3964
+      },
+      {
+        "id": "q24",
+        "query": "新学期选课和查课表怎么操作？教务处官网地址是多少？",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2779
+      },
+      {
+        "id": "q25",
+        "query": "评优评奖和困难认定一般怎么申请？把学生处官网发我",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 6683
+      },
+      {
+        "id": "q26",
+        "query": "想查询学校收费标准并网上缴费，怎么办理？入口链接在哪？",
+        "intent": "N/A",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2991
+      },
+      {
+        "id": "q27",
+        "query": "你好，你是谁？",
+        "intent": "N/A",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3167
+      },
+      {
+        "id": "q28",
+        "query": "谢谢你的帮助！",
+        "intent": "N/A",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2733
+      },
+      {
+        "id": "q29",
+        "query": "嗨，在吗？",
+        "intent": "N/A",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2864
+      },
+      {
+        "id": "q30",
+        "query": "再见，拜拜",
+        "intent": "N/A",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 4413
+      }
+    ]
+  },
+  {
     "mode": "agent_full",
-    "total": 8,
-    "intent_accuracy": 75.0,
+    "total": 30,
+    "intent_accuracy": 96.7,
     "url_hit_rate": 100.0,
     "url_hallucination_rate": 0.0,
-    "avg_latency_s": 11.77,
+    "avg_latency_s": 2.77,
     "details": [
       {
         "id": "q01",
@@ -25,7 +669,7 @@
         "url_hit": true,
         "fake_urls": [],
         "blocked_urls": [],
-        "latency_ms": 4833
+        "latency_ms": 2810
       },
       {
         "id": "q03",
@@ -35,51 +679,271 @@
         "url_hit": true,
         "fake_urls": [],
         "blocked_urls": [],
-        "latency_ms": 1
+        "latency_ms": 0
       },
       {
         "id": "q04",
-        "query": "生病考不了期末怎么申请缓考？给我教务处网址",
-        "intent": "COMPOUND",
-        "expected_intent": "COMPOUND",
-        "url_hit": true,
-        "fake_urls": [],
-        "blocked_urls": [],
-        "latency_ms": 27363
-      },
-      {
-        "id": "q05",
-        "query": "国家奖学金和助学金在哪看评定通知，流程是什么？",
-        "intent": "POLICY_QA",
-        "expected_intent": "COMPOUND",
-        "url_hit": true,
-        "fake_urls": [],
-        "blocked_urls": [],
-        "latency_ms": 23115
-      },
-      {
-        "id": "q06",
         "query": "辽师保研推免政策去哪个网站查？",
         "intent": "NAVIGATE",
         "expected_intent": "NAVIGATE",
         "url_hit": true,
         "fake_urls": [],
         "blocked_urls": [],
-        "latency_ms": 10400
+        "latency_ms": 3087
       },
       {
-        "id": "q07",
+        "id": "q05",
         "query": "图书馆借书和查知网数据库从哪进？",
-        "intent": "COMPOUND",
+        "intent": "NAVIGATE",
         "expected_intent": "NAVIGATE",
         "url_hit": true,
         "fake_urls": [],
         "blocked_urls": [],
-        "latency_ms": 28473
+        "latency_ms": 2491
+      },
+      {
+        "id": "q06",
+        "query": "辽宁师范大学官网首页网址是多少？",
+        "intent": "NAVIGATE",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 0
+      },
+      {
+        "id": "q07",
+        "query": "学生工作部官网怎么进？",
+        "intent": "NAVIGATE",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 0
       },
       {
         "id": "q08",
+        "query": "住宿费网上缴费平台入口在哪？",
+        "intent": "NAVIGATE",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 0
+      },
+      {
+        "id": "q09",
+        "query": "想看计算机学院的毕业论文通知，网站链接发一下",
+        "intent": "NAVIGATE",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 0
+      },
+      {
+        "id": "q10",
+        "query": "研究生招生简章和复试通知官网入口在哪里？",
+        "intent": "NAVIGATE",
+        "expected_intent": "NAVIGATE",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 0
+      },
+      {
+        "id": "q11",
+        "query": "因病参加不了期末考试，申请缓考一般需要走什么流程？",
+        "intent": "POLICY_QA",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 6778
+      },
+      {
+        "id": "q12",
+        "query": "国家奖学金和国家励志奖学金由学校哪个部门负责评定？",
+        "intent": "POLICY_QA",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3650
+      },
+      {
+        "id": "q13",
+        "query": "本科生选课退课、学籍管理和重修报名归哪个部门管？",
+        "intent": "POLICY_QA",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 4237
+      },
+      {
+        "id": "q14",
+        "query": "学生家庭经济困难认定和国家助学贷款是哪个部门负责的？",
+        "intent": "POLICY_QA",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 4654
+      },
+      {
+        "id": "q15",
+        "query": "学校收费项目公示和财务报账业务归哪个部门管理？",
+        "intent": "POLICY_QA",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3964
+      },
+      {
+        "id": "q16",
+        "query": "计算机与人工智能学院学生想了解专业培养方案应该关注什么渠道？",
+        "intent": "NAVIGATE",
+        "expected_intent": "POLICY_QA",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 2808
+      },
+      {
+        "id": "q17",
+        "query": "生病考不了期末怎么申请缓考？给我教务处网址",
+        "intent": "COMPOUND",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 4211
+      },
+      {
+        "id": "q18",
+        "query": "国家奖学金和助学金在哪看评定通知，流程是什么？",
+        "intent": "COMPOUND",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 5161
+      },
+      {
+        "id": "q19",
+        "query": "学费和住宿费怎么在网上缴纳？把计财处官网链接给我",
+        "intent": "COMPOUND",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 6332
+      },
+      {
+        "id": "q20",
+        "query": "挂科了想办理重修报名怎么操作？教务处入口在哪？",
+        "intent": "COMPOUND",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 4530
+      },
+      {
+        "id": "q21",
+        "query": "申请国家助学贷款需要关注哪个部门的通知？给一下官网网址",
+        "intent": "COMPOUND",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3566
+      },
+      {
+        "id": "q22",
+        "query": "想了解辽师硕士保研推免和复试政策，去哪个网站看？",
+        "intent": "COMPOUND",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 3791
+      },
+      {
+        "id": "q23",
+        "query": "大四毕业论文进度安排和院级教学通知怎么查？给我计算机学院官网",
+        "intent": "COMPOUND",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 4191
+      },
+      {
+        "id": "q24",
+        "query": "新学期选课和查课表怎么操作？教务处官网地址是多少？",
+        "intent": "COMPOUND",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 4155
+      },
+      {
+        "id": "q25",
+        "query": "评优评奖和困难认定一般怎么申请？把学生处官网发我",
+        "intent": "COMPOUND",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 4612
+      },
+      {
+        "id": "q26",
+        "query": "想查询学校收费标准并网上缴费，怎么办理？入口链接在哪？",
+        "intent": "COMPOUND",
+        "expected_intent": "COMPOUND",
+        "url_hit": true,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 8056
+      },
+      {
+        "id": "q27",
         "query": "你好，你是谁？",
+        "intent": "GENERAL",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 0
+      },
+      {
+        "id": "q28",
+        "query": "谢谢你的帮助！",
+        "intent": "GENERAL",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 0
+      },
+      {
+        "id": "q29",
+        "query": "嗨，在吗？",
+        "intent": "GENERAL",
+        "expected_intent": "GENERAL",
+        "url_hit": null,
+        "fake_urls": [],
+        "blocked_urls": [],
+        "latency_ms": 0
+      },
+      {
+        "id": "q30",
+        "query": "再见，拜拜",
         "intent": "GENERAL",
         "expected_intent": "GENERAL",
         "url_hit": null,

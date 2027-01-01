@@ -1,4 +1,4 @@
-"""Automated thesis evaluation script comparing llm_only vs naive_rag vs agent_full.
+r"""Automated thesis evaluation script comparing llm_only vs naive_rag vs agent_full.
 
 Usage:
     .\.venv\Scripts\python.exe scripts\evaluate.py
@@ -11,6 +11,7 @@ import argparse
 import json
 import re
 import sys
+import time
 from pathlib import Path
 from typing import List, Dict, Any
 
@@ -32,9 +33,20 @@ def evaluate_mode(dataset: List[Dict[str, Any]], mode: str) -> Dict[str, Any]:
     latencies: List[int] = []
     details = []
 
-    for item in dataset:
-        res = run_campus_agent(item["query"], mode=mode)
+    for idx, item in enumerate(dataset, 1):
+        res = None
+        for attempt in range(3):
+            try:
+                res = run_campus_agent(item["query"], mode=mode)
+                break
+            except Exception as e:
+                if attempt == 2:
+                    raise
+                print(f"[RETRY {attempt+1}] {mode} {item['id']}: {e}", flush=True)
+                time.sleep(2.0)
         latencies.append(res["latency_ms"])
+        if idx % 10 == 0 or idx == total:
+            print(f"  [{mode}] progress: {idx}/{total}", flush=True)
 
         # 1. Intent accuracy (only meaningful for agent_full)
         is_intent_ok = (res["intent"] == item["expected_intent"])

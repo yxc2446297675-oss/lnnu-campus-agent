@@ -1,50 +1,35 @@
 [
-  {
-    "id": "q01",
-    "query": "我想查期末成绩和课表，教务系统入口在哪？",
-    "expected_intent": "NAVIGATE",
-    "expected_url": "https://jwc.lnnu.edu.cn/"
-  },
-  {
-    "id": "q02",
-    "query": "学校学费在哪交？",
-    "expected_intent": "NAVIGATE",
-    "expected_url": "https://jcc.lnnu.edu.cn/"
-  },
-  {
-    "id": "q03",
-    "query": "计算机与人工智能学院官网链接给我",
-    "expected_intent": "NAVIGATE",
-    "expected_url": "https://jsj.lnnu.edu.cn/"
-  },
-  {
-    "id": "q04",
-    "query": "生病考不了期末怎么申请缓考？给我教务处网址",
-    "expected_intent": "COMPOUND",
-    "expected_url": "https://jwc.lnnu.edu.cn/"
-  },
-  {
-    "id": "q05",
-    "query": "国家奖学金和助学金在哪看评定通知，流程是什么？",
-    "expected_intent": "COMPOUND",
-    "expected_url": "https://xgb.lnnu.edu.cn/"
-  },
-  {
-    "id": "q06",
-    "query": "辽师保研推免政策去哪个网站查？",
-    "expected_intent": "NAVIGATE",
-    "expected_url": "https://master.lnnu.edu.cn/"
-  },
-  {
-    "id": "q07",
-    "query": "图书馆借书和查知网数据库从哪进？",
-    "expected_intent": "NAVIGATE",
-    "expected_url": "https://lib.lnnu.edu.cn/"
-  },
-  {
-    "id": "q08",
-    "query": "你好，你是谁？",
-    "expected_intent": "GENERAL",
-    "expected_url": ""
-  }
+  {"id": "q01", "query": "我想查期末成绩和课表，教务系统入口在哪？", "expected_intent": "NAVIGATE", "expected_url": "https://jwc.lnnu.edu.cn/"},
+  {"id": "q02", "query": "学校学费在哪交？", "expected_intent": "NAVIGATE", "expected_url": "https://jcc.lnnu.edu.cn/"},
+  {"id": "q03", "query": "计算机与人工智能学院官网链接给我", "expected_intent": "NAVIGATE", "expected_url": "https://jsj.lnnu.edu.cn/"},
+  {"id": "q04", "query": "辽师保研推免政策去哪个网站查？", "expected_intent": "NAVIGATE", "expected_url": "https://master.lnnu.edu.cn/"},
+  {"id": "q05", "query": "图书馆借书和查知网数据库从哪进？", "expected_intent": "NAVIGATE", "expected_url": "https://lib.lnnu.edu.cn/"},
+  {"id": "q06", "query": "辽宁师范大学官网首页网址是多少？", "expected_intent": "NAVIGATE", "expected_url": "https://www.lnnu.edu.cn/"},
+  {"id": "q07", "query": "学生工作部官网怎么进？", "expected_intent": "NAVIGATE", "expected_url": "https://xgb.lnnu.edu.cn/"},
+  {"id": "q08", "query": "住宿费网上缴费平台入口在哪？", "expected_intent": "NAVIGATE", "expected_url": "https://jcc.lnnu.edu.cn/"},
+  {"id": "q09", "query": "想看计算机学院的毕业论文通知，网站链接发一下", "expected_intent": "NAVIGATE", "expected_url": "https://jsj.lnnu.edu.cn/"},
+  {"id": "q10", "query": "研究生招生简章和复试通知官网入口在哪里？", "expected_intent": "NAVIGATE", "expected_url": "https://master.lnnu.edu.cn/"},
+
+  {"id": "q11", "query": "因病参加不了期末考试，申请缓考一般需要走什么流程？", "expected_intent": "POLICY_QA", "expected_url": ""},
+  {"id": "q12", "query": "国家奖学金和国家励志奖学金由学校哪个部门负责评定？", "expected_intent": "POLICY_QA", "expected_url": ""},
+  {"id": "q13", "query": "本科生选课退课、学籍管理和重修报名归哪个部门管？", "expected_intent": "POLICY_QA", "expected_url": ""},
+  {"id": "q14", "query": "学生家庭经济困难认定和国家助学贷款是哪个部门负责的？", "expected_intent": "POLICY_QA", "expected_url": ""},
+  {"id": "q15", "query": "学校收费项目公示和财务报账业务归哪个部门管理？", "expected_intent": "POLICY_QA", "expected_url": ""},
+  {"id": "q16", "query": "计算机与人工智能学院学生想了解专业培养方案应该关注什么渠道？", "expected_intent": "POLICY_QA", "expected_url": ""},
+
+  {"id": "q17", "query": "生病考不了期末怎么申请缓考？给我教务处网址", "expected_intent": "COMPOUND", "expected_url": "https://jwc.lnnu.edu.cn/"},
+  {"id": "q18", "query": "国家奖学金和助学金在哪看评定通知，流程是什么？", "expected_intent": "COMPOUND", "expected_url": "https://xgb.lnnu.edu.cn/"},
+  {"id": "q19", "query": "学费和住宿费怎么在网上缴纳？把计财处官网链接给我", "expected_intent": "COMPOUND", "expected_url": "https://jcc.lnnu.edu.cn/"},
+  {"id": "q20", "query": "挂科了想办理重修报名怎么操作？教务处入口在哪？", "expected_intent": "COMPOUND", "expected_url": "https://jwc.lnnu.edu.cn/"},
+  {"id": "q21", "query": "申请国家助学贷款需要关注哪个部门的通知？给一下官网网址", "expected_intent": "COMPOUND", "expected_url": "https://xgb.lnnu.edu.cn/"},
+  {"id": "q22", "query": "想了解辽师硕士保研推免和复试政策，去哪个网站看？", "expected_intent": "COMPOUND", "expected_url": "https://master.lnnu.edu.cn/"},
+  {"id": "q23", "query": "大四毕业论文进度安排和院级教学通知怎么查？给我计算机学院官网", "expected_intent": "COMPOUND", "expected_url": "https://jsj.lnnu.edu.cn/"},
+  {"id": "q24", "query": "新学期选课和查课表怎么操作？教务处官网地址是多少？", "expected_intent": "COMPOUND", "expected_url": "https://jwc.lnnu.edu.cn/"},
+  {"id": "q25", "query": "评优评奖和困难认定一般怎么申请？把学生处官网发我", "expected_intent": "COMPOUND", "expected_url": "https://xgb.lnnu.edu.cn/"},
+  {"id": "q26", "query": "想查询学校收费标准并网上缴费，怎么办理？入口链接在哪？", "expected_intent": "COMPOUND", "expected_url": "https://jcc.lnnu.edu.cn/"},
+
+  {"id": "q27", "query": "你好，你是谁？", "expected_intent": "GENERAL", "expected_url": ""},
+  {"id": "q28", "query": "谢谢你的帮助！", "expected_intent": "GENERAL", "expected_url": ""},
+  {"id": "q29", "query": "嗨，在吗？", "expected_intent": "GENERAL", "expected_url": ""},
+  {"id": "q30", "query": "再见，拜拜", "expected_intent": "GENERAL", "expected_url": ""}
 ]
